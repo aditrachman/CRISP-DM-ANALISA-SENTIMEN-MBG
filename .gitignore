@@ -1,0 +1,21 @@
+# Playwright MCP cache
+.playwright-mcp/
+
+# Logs & temp files
+*.log
+page-*.yml
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Notebook (too large for Streamlit, keep local)
+*.ipynb
+
+# Pipeline source (keep for reference, CSV/images are what dashboard needs)
+# Keep DatasetMBG_labeled.csv and perbandingan_model.csv - they're the dashboard data
